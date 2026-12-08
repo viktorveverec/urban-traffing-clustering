@@ -1,10 +1,10 @@
-#Spatio-Temporal Analysis of Urban Traffic Patterns Using Clustering Methods
+# Spatio-Temporal Analysis of Urban Traffic Patterns Using Clustering Methods
 
 Bachelor's thesis at the University of Zagreb, Faculty of Electrical Engineering and Computing (FER), 2026.
 
 This project groups world cities by the similarity of their traffic patterns, using unsupervised machine learning on real traffic detector data. The cities are compared on how their traffic flow and detector occupancy behave across the day and the week, and the results are validated with two complementary clustering approaches.
 
-##Dataset
+## Dataset
 
 The analysis uses UTD19, a public dataset of urban traffic data published by the Institute for Transport Planning and Systems (IVT) at ETH Zürich.
 
@@ -12,7 +12,7 @@ The analysis uses UTD19, a public dataset of urban traffic data published by the
 - 23,626 traffic detectors
 - 40 cities, recorded between 2008 and 2018
 
-##Methodology
+## Methodology
 
 1. Exploratory analysis and cleaning
 
@@ -39,7 +39,7 @@ The analysis uses UTD19, a public dataset of urban traffic data published by the
 - Ran HDBSCAN on the UMAP coordinates as an independent, density-based check of the K-means results
 - Compared clusters using heatmaps of the scaled features
 
-##Results
+## Results
 
 K-means with K = 3 gave the best balance between cluster quality and interpretability:
 
@@ -53,12 +53,12 @@ HDBSCAN closely matched these results. It reproduced cluster 3 exactly and clust
 
 Key finding: the clusters are not explained by geography or city size. Cities group by how their traffic networks actually behave over the day and the week.
 
-##Limitations
+## Limitations
 - Only 17 cities remained after cleaning, so the results are sensitive to individual cities and don't support broad generalisations
 - Data quality issues, such as invalid values and short measurement periods, required excluding several cities
 - City-level aggregation summarises the whole city with one profile and ignores differences between areas within a city
 
-##Tech stack
+## Tech stack
 
 Python, Jupyter Notebook, pandas, scikit-learn, UMAP, HDBSCAN, Matplotlib
 
