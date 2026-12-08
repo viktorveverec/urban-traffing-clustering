@@ -6,7 +6,7 @@ This project groups world cities by the similarity of their traffic patterns, us
 
 ## Dataset
 
-The analysis uses UTD19, a public dataset of urban traffic data published by the Institute for Transport Planning and Systems (IVT) at ETH Zürich.
+The analysis uses [UTD19](https://www.research-collection.ethz.ch/entities/researchdata/bfb14ee7-82c8-4357-a293-3bf18d8f93f9), a public dataset of urban traffic data published by the Institute for Transport Planning and Systems (IVT) at ETH Zürich.
 
 - About 134 million measurements
 - 23,626 traffic detectors
