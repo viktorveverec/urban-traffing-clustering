@@ -43,10 +43,11 @@ Calculated the mean and standard deviation of flow and occupancy for each catego
 
 K-means with K = 3 gave the best balance between cluster quality and interpretability:
 
-Cluster	Cities;	Traffic profile
-1.	Bremen, Essen, Santander, Strasbourg, Taipei, Tokyo, Toulouse, Wolfsburg;	Average flow, low occupancy: free-flowing traffic without heavy congestion
-2.	Augsburg, Darmstadt, Hamburg, Speyer, Torino, Toronto;	Low flow, high occupancy: dense, slow-moving traffic
-3.	Cagliari, Marseille, Paris;	High and variable flow that stays high at weekends
+| Cluster | Cities | Traffic profile |
+|---|---|---|
+| 1 | Bremen, Essen, Santander, Strasbourg, Taipei, Tokyo, Toulouse, Wolfsburg | Average flow, low occupancy: free-flowing traffic without heavy congestion |
+| 2 | Augsburg, Darmstadt, Hamburg, Speyer, Torino, Toronto | Low flow, high occupancy: dense, slow-moving traffic |
+| 3 | Cagliari, Marseille, Paris | High and variable flow that stays high at weekends |
 
 HDBSCAN closely matched these results. It reproduced cluster 3 exactly and cluster 2 almost entirely, while splitting cluster 1 into smaller groups and marking two cities as noise.
 
