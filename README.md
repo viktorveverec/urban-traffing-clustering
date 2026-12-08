@@ -61,10 +61,5 @@ Key finding: the clusters are not explained by geography or city size. Cities gr
 
 Python, Jupyter Notebook, pandas, scikit-learn, UMAP, HDBSCAN, Matplotlib
 
-Repository structure
-├── notebook.ipynb            # Full analysis: cleaning, features, clustering, visualisation
-├── thesis_summary_en.pdf     # English summary of the thesis
-└── README.md
-
 Author: Viktor Veverec 
 Mentor: doc. dr. sc. Nikolina Frid
